@@ -1,0 +1,1 @@
+[[Maxima Plugin under Linux]]
